@@ -60,13 +60,13 @@ Because there are a couple of modules that use UART for communication and all of
 
 
 [1]:http://www.soselectronic.com/?str=371&artnum=73609&name=hammond-rp1245
-[2]:https://www.dropbox.com/s/x5vivo848e2ce9l/Cutie%20Hammond%20RP1245.jpg?raw=1
+[2]:http://crono.ski/github_img/Cutie%20Hammond%20RP1245.jpg
 [3]:http://www.tme.eu/gb/details/pic18f46k22-i_p/8-bit-microchip-microcontrollers/microchip-technology/
-[4]:https://www.dropbox.com/s/juiwzajj2ge11rl/DIP40.jpg?raw=1
+[4]:http://crono.ski/github_img/DIP40.jpg
 [5]:http://www.soselectronic.ro/?str=371&artnum=142653&name=stronglink-sl015m-3
-[6]:https://www.dropbox.com/s/0vgio47edj6rn0w/SL015M-3.jpg?raw=1
+[6]:http://crono.ski/github_img/SL015M-3.jpg
 [7]:http://www.rfidshop.com/iso-card-i-code-sli-2730-p.asp
-[8]:https://www.dropbox.com/s/lidxrvpcsbhui4j/I2C%20Bus.png?dl=0
+[8]:http://crono.ski/github_img/I2C%20Bus.png
 [9]:http://www.adelaida.ro/pic12f1840.html
 
 
