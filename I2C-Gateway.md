@@ -19,37 +19,37 @@ I2C protocol will allow the master to write or to read data from a slave. Before
 
 How many bytes received from the UART device are in the Rx buffer? If the UART device sends some data, the bytes get into the Rx buffer. Of course if the buffer is full the received bytes will be ignored (but a error bit will be set so the master will know that some data was lost by requesting the error byte).
 
-Master: Start
-Master: 0b1000001**0** (slave address + 0[write to slave])
-Slave: ACK
-Master: **0x01** (the command)
-Slave: ACK
-Master: RepeatedStart
-Master: 0b1000001**1** (slave address + 1[read from slave])
-Slave: ACK
-Slave: **0x02** (slave responds with the number of bytes available to be read - 2 in this example)
-Master: ACK
-Master: Stop
+Master: Start<br>
+Master: 0b1000001**0** (slave address + 0[write to slave])<br>
+Slave: ACK<br>
+Master: **0x01** (the command)<br>
+Slave: ACK<br>
+Master: RepeatedStart<br>
+Master: 0b1000001**1** (slave address + 1[read from slave])<br>
+Slave: ACK<br>
+Slave: **0x02** (slave responds with the number of bytes available to be read - 2 in this example)<br>
+Master: ACK<br>
+Master: Stop<br>
 
 ##### Get data from Rx buffer [0x02]
 
 Get data from the Rx buffer. The available bytes in the buffer will be sent to master one by one as long as the master requests for data ([ACK][2]). If there are no more data in the buffer, the slave will send 0x00 bytes.
 
-Master: Start
-Master: 0b1000001**0** (slave address + 0[write to slave])
-Slave: ACK
-Master: **0x02** (the command)
-Slave: ACK
-Master: RepeatedStart
-Master: 0b1000001**1** (slave address + 1[read from slave])
-Slave: ACK
-Slave: **0x61** (slave responds with the first available byte in the buffer)
-Master: ACK
-Slave: **0x62** (slave responds with the next available byte in the buffer)
-Master: ACK
-Slave: **0x00** (there are now more bytes in the buffer so the slave sends 0x00)
-Master: NACK (master stops data transfer)
-Master: Stop
+Master: Start<br>
+Master: 0b1000001**0** (slave address + 0[write to slave])<br>
+Slave: ACK<br>
+Master: **0x02** (the command)<br>
+Slave: ACK<br>
+Master: RepeatedStart<br>
+Master: 0b1000001**1** (slave address + 1[read from slave])<br>
+Slave: ACK<br>
+Slave: **0x61** (slave responds with the first available byte in the buffer)<br>
+Master: ACK<br>
+Slave: **0x62** (slave responds with the next available byte in the buffer)<br>
+Master: ACK<br>
+Slave: **0x00** (there are now more bytes in the buffer so the slave sends 0x00)<br>
+Master: NACK (master stops data transfer)<br>
+Master: Stop<br>
 
 ##### Get free space in Tx buffer [0x03]
 
@@ -61,18 +61,18 @@ Before putting data into Tx buffer the master has to ask if the buffer has enoug
 
 The content of Tx buffer will be sent to UART port as soon as possible. 
 
-Master: Start
-Master: 0b1000001**0** (slave address + 0[write to slave])
-Slave: ACK
-Master: **0x03** (the command)
-Slave: ACK
-Master: **0x61** (first byte)
-Slave: ACK
-Master: **0x62** (second byte)
-Slave: ACK
-Master: **0x63** (third byte)
-Slave: ACK
-Master: Stop
+Master: Start<br>
+Master: 0b1000001**0** (slave address + 0[write to slave])<br>
+Slave: ACK<br>
+Master: **0x03** (the command)<br>
+Slave: ACK<br>
+Master: **0x61** (first byte)<br>
+Slave: ACK<br>
+Master: **0x62** (second byte)<br>
+Slave: ACK<br>
+Master: **0x63** (third byte)<br>
+Slave: ACK<br>
+Master: Stop<br>
 
 
 [1]:http://crono.ski/github_img/I2CGateway%20Pinout.png
