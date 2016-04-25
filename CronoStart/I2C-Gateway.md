@@ -52,6 +52,7 @@ Examples for FOSC=8Mhz. (SPBRG values are in decimal)
 | 300 | 300 |
 
 **BRGH=0, BRG16=0**
+
 |  Baud | Actual | Error % | SPBRG |
 |-------|--------|---------|-------|
 |  1200 |  1202  |   0.16  |  103  |
