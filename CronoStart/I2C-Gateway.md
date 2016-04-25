@@ -2,7 +2,15 @@ The gateway must have two hardware ports (UART and I2C) and a pin used for inter
 
 ![Pinout][1]
 
-At this moment the I2C address is a constant in firmware (0b10000010).
+### I2C address
+
+Is kept in EEPROM at 0x01.
+As binary, the address allways starts with a 1 (this is a convention made so the address doesn't conflict with Proteus). 
+The last bit (R/W) is allways 0.
+So the device identification is made only with the remaining middle 6 bits.
+The ID will be specific for the served UART device. (ToDo: a list with the id's for different devices, bluettoth, gsm, rfid etc...)
+
+Ex. 0b10000010
 
 ### I2CGateway commands
 
@@ -15,12 +23,69 @@ I2C protocol will allow the master to write or to read data from a slave. Before
 * [Get free space in Tx buffer [0x03]]((#command3) 
 * [Put data to Tx buffer [0x04]](#command4) 
 * [Get UART error byte [0x05]](#command5) 
+* [Set UART baud rate [0x06]](#command6) 
 
-### Specifications
+### Buffers
 
-There are two buffers which will hold the data in transit. Both are 100 bytes in size.
+There are two [buffers](Data Buffer) which will hold the data in transit. Both are 100 bytes in size.
 * One buffer will hold data that came from UART port until the master will ask for it through I2C.
 * The second buffer will hold the data received from the master by I2C until it will be sent to UART port.
+
+### UART baud rate
+
+The chip works at 8Mhz. and the baud rate is calculated after the formula bellow (available in the datasheet).
+
+![UART Baud][3]
+
+The parameters are saved in EEPROM and can be changed using command 0x06.
+* BRGH at 0x01
+* BRG16 at 0x02
+* SPBRGH at 0x03
+* SPBRG at 0x04
+
+SPBRG can be calculated using this [application][4]. It will take as parameters FOSC and desired BAUD and will output SPBRG for all combinations of BRGH and BRG16.
+
+Examples for FOSC=8Mhz. (SPBRG values are in decimal)
+
+**BRGH=0, BRG16=0**
+|  Baud | Actual | Error % | SPBRG |
+|:-----:|:------:|:-------:|:-----:|
+|  1200 |  1202  |   0.16  |  103  |
+|  2400 |  2404  |   0.16  |   51  |
+|  9600 |  9615  |   0.16  |   12  |
+| 10417 |  10417 |    0    |   11  |
+
+**BRGH=1, BRG16=0**
+|  Baud | Actual | Error % | SPBRG |
+|:-----:|:------:|:-------:|:-----:|
+|  2400 |  2404  |   0.16  |  207  |
+|  9600 |  9615  |   0.16  |   51  |
+| 10417 |  10417 |    0    |   47  |
+| 19.2k |  19231 |   0.16  |   25  |
+| 57.6k |  55556 |  -3.55  |   8   |
+
+**BRGH=0, BRG16=1**
+|  Baud | Actual | Error % | SPBRG |
+|:-----:|:------:|:-------:|:-----:|
+|  300  |  299.9 |  -0.02  |  1666 |
+|  1200 |  1199  |  -0.08  |  416  |
+|  2400 |  2404  |   0.16  |  207  |
+|  9600 |  9615  |   0.16  |   51  |
+| 10417 |  10417 |    0    |   47  |
+| 19.2k | 19.23k |   0.16  |   25  |
+| 57.6k |  55556 |  -3.55  |   8   |
+
+**BRGH=1, BRG16=1**
+|  Baud  | Actual | Error % | SPBRG |
+|:------:|:------:|:-------:|:-----:|
+|   300  |   300  |    0    |  6666 |
+|  1200  |  1200  |  -0.02  |  1666 |
+|  2400  |  2401  |   0.04  |  832  |
+|  9600  |  9615  |   0.16  |  207  |
+|  10417 |  10417 |    0    |  191  |
+|  19.2k | 19.23k |   0.16  |  103  |
+|  57.6k | 57.14k |  -0.79  |   34  |
+| 115.2k | 117.6k |   2.12  |   16  |
 
 
 <a name="command1"></a>
@@ -121,5 +186,5 @@ Master: Stop<br>
 
 [1]:http://crono.ski/github_img/I2CGateway%20Pinout.png
 [2]:https://en.wikipedia.org/wiki/I%C2%B2C#Reference_design
-
-
+[3]:http://crono.ski/github_img/I2CGateway%20UART%20baud%20calc.png
+[4]:https://github.com/AdrianPata/MicrochipBaudCalculator

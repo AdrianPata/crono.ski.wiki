@@ -4,7 +4,7 @@ The main unit is literally a box which contains the processing chips for the var
 * External memory
 * [RFID Reader](#rfid-reader)
 * [RFID Cards](#rfid-cards)
-* Bluetooth module
+* [Bluetooth module](#bluetooth-module)
 * [I2C Bus](#i2c-bus)
 * [I2C Gateways](#i2c-gateways)
 
@@ -40,9 +40,19 @@ The main unit is literally a box which contains the processing chips for the var
 * Unique 64 bit serial number
 * Memory: 1024 Bit, EEPROM Read/Write
 
+### Bluetooth module
+![BTM182][10]
+* Distributor [www.adelaida.ro][11]
+* BTM182 bluetooth module
+
+This is a gate to the main unit if the GSM is not working.
+
+[Go to Bluetooth module page](Bluetooth module)
+
+
 ### I2C Bus
 
-
+![I2CBus][12]
 
 ### I2C Gateways
 
@@ -68,5 +78,6 @@ Because there are a couple of modules that use UART for communication and all of
 [7]:http://www.rfidshop.com/iso-card-i-code-sli-2730-p.asp
 [8]:http://crono.ski/github_img/I2C%20Bus.png
 [9]:http://www.adelaida.ro/pic12f1840.html
-
-
+[10]:http://crono.ski/github_img/btm-180.jpg
+[11]:http://www.adelaida.ro/modul-bluetooth-cu-antena-btm-182.html
+[12]:http://crono.ski/github_img/I2C%20Bus%20Detail.png
