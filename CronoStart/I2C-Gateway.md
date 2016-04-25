@@ -20,7 +20,7 @@ I2C protocol will allow the master to write or to read data from a slave. Before
 
 * [Get Rx buffer size [0x01]](#command1) 
 * [Get data from Rx buffer [0x02]](#command2) 
-* [Get free space in Tx buffer [0x03]]((#command3) 
+* [Get free space in Tx buffer [0x03]](#command3) 
 * [Put data to Tx buffer [0x04]](#command4) 
 * [Get UART error byte [0x05]](#command5) 
 * [Set UART baud rate [0x06]](#command6) 
@@ -49,7 +49,7 @@ Examples for FOSC=8Mhz. (SPBRG values are in decimal)
 
 **BRGH=0, BRG16=0**
 |  Baud | Actual | Error % | SPBRG |
-|:-----:|:------:|:-------:|:-----:|
+|-------|--------|---------|-------|
 |  1200 |  1202  |   0.16  |  103  |
 |  2400 |  2404  |   0.16  |   51  |
 |  9600 |  9615  |   0.16  |   12  |
