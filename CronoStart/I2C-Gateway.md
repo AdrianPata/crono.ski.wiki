@@ -47,9 +47,6 @@ SPBRG can be calculated using this [application][4]. It will take as parameters 
 
 Examples for FOSC=8Mhz. (SPBRG values are in decimal)
 
-| Baud | Actual |
-|------|--------|
-| 300 | 300 |
 
 **BRGH=0, BRG16=0**
 
@@ -61,6 +58,7 @@ Examples for FOSC=8Mhz. (SPBRG values are in decimal)
 | 10417 |  10417 |    0    |   11  |
 
 **BRGH=1, BRG16=0**
+
 |  Baud | Actual | Error % | SPBRG |
 |:-----:|:------:|:-------:|:-----:|
 |  2400 |  2404  |   0.16  |  207  |
@@ -70,6 +68,7 @@ Examples for FOSC=8Mhz. (SPBRG values are in decimal)
 | 57.6k |  55556 |  -3.55  |   8   |
 
 **BRGH=0, BRG16=1**
+
 |  Baud | Actual | Error % | SPBRG |
 |:-----:|:------:|:-------:|:-----:|
 |  300  |  299.9 |  -0.02  |  1666 |
@@ -81,6 +80,7 @@ Examples for FOSC=8Mhz. (SPBRG values are in decimal)
 | 57.6k |  55556 |  -3.55  |   8   |
 
 **BRGH=1, BRG16=1**
+
 |  Baud  | Actual | Error % | SPBRG |
 |:------:|:------:|:-------:|:-----:|
 |   300  |   300  |    0    |  6666 |
