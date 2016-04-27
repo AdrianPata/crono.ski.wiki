@@ -1,5 +1,3 @@
-#CRONO.SKI
-
 **CRONO.SKI** is an electronic timing system for skiers which can be used by other athletes as well. It's main purpose is to assist the training.
 
 ##Basic idea
