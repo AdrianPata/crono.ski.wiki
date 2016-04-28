@@ -25,6 +25,8 @@ The main unit is literally a box which contains the processing chips for the var
 	* Case	DIP40
 	* Program memory	64kB
 
+[Go to main processing unit page](Main processing unit)
+
 ### RFID Reader
 ![SL015M-3][6]
 * Distributor [www.soselectronic.com][5]
