@@ -4,7 +4,7 @@ The gateway must have two hardware ports (UART and I2C) and a pin used for inter
 
 ### I2C address
 
-Is kept in EEPROM at 0x01.
+Is kept in **EEPROM** at **0x00**.
 As binary, the address allways starts with a 1 (this is a convention made so the address doesn't conflict with Proteus). 
 The last bit (R/W) is allways 0.
 So the device identification is made only with the remaining middle 6 bits.

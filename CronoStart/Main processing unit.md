@@ -5,14 +5,11 @@ The firmware is divided into modules which have some general functions:
 * DoWork function which is called as often as possible (in a main loop). This function must use as little time as possible.
 * Hardware interrupts for peripherals. An interrupt will suspend the program flow (usually the main loop) and will execute a piece of specific code. As with the DoWork function, this will have to take as little time as possible.
 
-The reason for the fast executing functions above is that each of them will have the chance to execute almost in real time, so if one of them has to do a lot of work is better to split that work into pieces.
+The reason for the fast executing functions above is that each of them will have the chance to execute almost in real time.
 
-### EUSART 1
+### Software Modules
+* [Console](MPU Console)
+* [Bluetooth](MPU Bluetooth)
 
-The microchip has two UART ports. The first one is used as a console output for the development phase. 
-
-It uses two buffers:
-* receive buffer
-* transmit buffer
 
 
