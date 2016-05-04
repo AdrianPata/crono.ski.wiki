@@ -28,6 +28,7 @@ Under test conditions (22.2C 53%Humidity) the power consumption is:
 #### Module configuration
 
 **ATN?** display the device name.
+
 **ATN=CronoStart** set the device name
 
 **ATE0** character received from UART are not echoed back
