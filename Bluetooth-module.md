@@ -34,7 +34,7 @@ Under test conditions (22.2C 53%Humidity) the power consumption is:
 
 **ATP=12345678** set the pin.
 
-**ATQ1** Does not display result codes: OK, CONNECT, DISCONNECT, ERROR
+**ATQ0** Display result codes: OK, CONNECT, DISCONNECT, ERROR
 
 [1]:http://crono.ski/github_img/btm-182-pinout.png
 [2]:http://crono.ski/github_img/btm-182-final.jpg
