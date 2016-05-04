@@ -29,9 +29,11 @@ When the module is not connected, it is in command mode. When entering command, 
 **Master connect**
 
 CONNECT  '001B-DC-0686D7'
+
 **0d 0a** 43 4f 4e 4e 45 43   54 **20 20** 27 30 30 31 42   2d 44 43 2d 30 36 38 36   44 37 27 **0d 0a**
 
 **Master disconnect**
 
 DISCONNECT  '001B-DC-0686D7'
+
 **0d 0a** 44 49 53 43 4f 4e   4e 45 43 54 **20 20** 27 30   30 31 42 2d 44 43 2d 30   36 38 36 44 37 27 **0d 0a**
