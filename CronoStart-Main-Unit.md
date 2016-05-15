@@ -1,5 +1,6 @@
 The main unit is literally a box which contains the processing chips for the various functions.
 * [Box enclosure](#box-enclosure)
+* [Prototype board](#prototype-board)
 * [Main processing unit](#main-processing-unit)
 * External memory
 * [RFID Reader](#rfid-reader)
@@ -13,6 +14,11 @@ The main unit is literally a box which contains the processing chips for the var
 * Distributor [www.soselectronic.com][1] 
 * RP1245 HAMMOND ABS
 * Size: 165x125x75mm
+
+### Prototype Board
+* Distributor [www.www.conexelectronic.ro][13]
+* PLACA TEST 150X100 PASTILE ROTUNDE
+* COD:13244
  
 ### Main processing unit
 ![PIC18F46K22][4]
@@ -83,3 +89,4 @@ Because there are a couple of modules that use UART for communication and all of
 [10]:http://crono.ski/github_img/btm-180.jpg
 [11]:http://www.adelaida.ro/modul-bluetooth-cu-antena-btm-182.html
 [12]:http://crono.ski/github_img/I2C%20Bus%20Detail.png
+[13]:http://www.conexelectronic.ro/produs.php?id=137377
