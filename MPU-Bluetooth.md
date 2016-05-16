@@ -13,13 +13,6 @@ The received bytes are printed in the console.
 **ATP=12345678** set the pin.
 **ATQ0** Display result codes: OK, CONNECT, DISCONNECT, ERROR
 
-#### UART settings
-
-* Baud rate: 19200 bps
-* Data bit: 8
-* Parity: none
-* Stop bit: 1
-
 #### UART specifications
 
 When the module is not connected, it is in command mode. When entering command, they must end with 0x0D(CR). Every answer from the module ends with 0x0D 0x0A (CR LF). 

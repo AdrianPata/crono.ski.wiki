@@ -8,6 +8,7 @@ The main unit is literally a box which contains the processing chips for the var
 * [Bluetooth module](#bluetooth-module)
 * [I2C Bus](#i2c-bus)
 * [I2C Gateways](#i2c-gateways)
+* [GSM Module](#gsm-module) 
 
 ### Box Enclosure
 ![RP1245 HAMMOND ABS][2]
@@ -75,7 +76,13 @@ Because there are a couple of modules that use UART for communication and all of
 
 [Go to I2C Gateway page](I2C Gateway)
 
+### GSM Module
+![GSM3][14]
+* Distributor [www.tme.eu][15]
+* MIKROELEKTRONIKA GSM3 CLICK
+* SIM800H GSM module
 
+[Go to GSM Module page](GSM Module)
 
 [1]:http://www.soselectronic.com/?str=371&artnum=73609&name=hammond-rp1245
 [2]:http://crono.ski/github_img/Cutie%20Hammond%20RP1245.jpg
@@ -90,3 +97,5 @@ Because there are a couple of modules that use UART for communication and all of
 [11]:http://www.adelaida.ro/modul-bluetooth-cu-antena-btm-182.html
 [12]:http://crono.ski/github_img/I2C%20Bus%20Detail.png
 [13]:http://www.conexelectronic.ro/produs.php?id=137377
+[14]:http://crono.ski/github_img/gsm3click.jpg
+[15]:http://www.tme.eu/ro/details/mikroe-1720/kituri-de-dezvoltare-altele/mikroelektronika/gsm3-click/

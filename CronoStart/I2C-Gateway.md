@@ -31,6 +31,17 @@ There are two [buffers](Data Buffer) which will hold the data in transit. Both a
 * One buffer will hold data that came from UART port until the master will ask for it through I2C.
 * The second buffer will hold the data received from the master by I2C until it will be sent to UART port.
 
+### EEPROM Configuration
+
+Non volatile parameters. For actual I2C Gateway configuration, see each module page.
+
+| Address |   Name  | Length |             Details             |
+|:-------:|:-------:|:------:|:-------------------------------:|
+|   0x00  | I2C Adr |    1   | Slave address stored in SSP1ADD |
+|   0x01  |   BRGH  |    1   |           UART config           |
+|   0x02  |  BRG16  |    1   |           UART config           |
+|   0x03  |  SPBRG  |    2   |           UART config           |
+
 ### UART baud rate
 
 The chip works at 8Mhz. and the baud rate is calculated after the formula bellow (available in the datasheet).
