@@ -10,6 +10,9 @@ The main unit is literally a box which contains the processing chips for the var
 * [I2C Gateways](#i2c-gateways)
 * [GSM Module](#gsm-module) 
 
+
+**Work on PCB prototype**
+
 [PCB Work](PCB Work)
 
 ### Box Enclosure
