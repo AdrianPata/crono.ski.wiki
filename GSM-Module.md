@@ -1,4 +1,4 @@
-** GSM3 SIM800H **
+**GSM3 SIM800H**
 
 Allows the device to connect to CronoHub.
 
