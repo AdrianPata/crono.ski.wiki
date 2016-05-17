@@ -4,11 +4,11 @@ Allows the device to connect to CronoHub.
 
 ### General Specification
 
-Supply voltage: 3.3V & 5V
-Operating temperature range: -40C +85C
-GPRS transfer: 85.6 kbps
-Integrate the TCP/IP protocol.
-Support SIM card: 1.8V, 3V
+*Supply voltage: 3.3V & 5V
+*Operating temperature range: -40C +85C
+*GPRS transfer: 85.6 kbps
+*Integrate the TCP/IP protocol.
+*Support SIM card: 1.8V, 3V
 
 ### Configuration
 
