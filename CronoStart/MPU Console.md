@@ -11,4 +11,4 @@ All the received bytes on UART port are stored in the RX buffer and represent th
 #### Commands
 * **uerr** will display the UART error byte.
 * **bt:...** will send the charachters after "bt:" to the [bluetooth](Bluetooth module) device.
-
+* **systime** display the time since system start
