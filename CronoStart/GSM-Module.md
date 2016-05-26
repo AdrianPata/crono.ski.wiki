@@ -24,8 +24,8 @@ Allows the device to connect to CronoHub.
 | Address |   Name  | Length |       Value       |
 |:-------:|:-------:|:------:|:-----------------:|
 |   0x00  | I2C Adr |    1   | 0b10000100 - 0x84 |
-|   0x01  |   BRGH  |    1   |        0x01       |
-|   0x02  |  BRG16  |    1   |        0x00       |
+|   0x01  |   BRGH  |    1   |        0x00       |
+|   0x02  |  BRG16  |    1   |        0x01       |
 |   0x03  |  SPBRG  |    2   |       0x0019      |
 
 UART: 19200
